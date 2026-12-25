@@ -3,10 +3,6 @@
 </p>
 
 <h3 align="center">One Night. One Chai.</h3>
-<p align="center">Watch the full film with sound 🔊</p>
-
-VIDEO_YAHAN
-
 <p align="center">
   <a href="https://ashutosh19-dev.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ashutosh-kumar-rao">LinkedIn</a> &nbsp;·&nbsp;
